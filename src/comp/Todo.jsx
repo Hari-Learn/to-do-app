@@ -34,8 +34,8 @@ const Todo = () => {
         
         if(idx < (tasks.length-1)){
             const updatedTasks = [...tasks];
-            [updatedTasks[idx - 1], updatedTasks[idx]] = 
-                [updatedTasks[idx], updatedTasks[idx - 1]];
+            [updatedTasks[idx + 1], updatedTasks[idx]] = 
+                [updatedTasks[idx], updatedTasks[idx + 1]];
             setTasks(updatedTasks)
         }
     }
@@ -66,7 +66,8 @@ const Todo = () => {
     const searchItemArray = tasks.filter(item => (item.includes(searchItem)))
     return(
         <>
-        <div className="to-indigo-50">
+        <div className="to-do-form">
+            <h1>To Do App + React</h1> 
             <input type="text"
                 placeholder="🔍 Search a task"
                 onChange={(e)=>setSearchItem(e.target.value)}
@@ -79,6 +80,7 @@ const Todo = () => {
                 value={newTask}
             />
             <button 
+            className="add-btn"
             onClick={addNewTask}>
                {isEditing ? 'Edit':'Add'} 
             </button>
@@ -87,12 +89,13 @@ const Todo = () => {
             <ol>
                 {searchItemArray.map((item,idx) => (
                     <li key={idx}>
-                        {item} 
-                        <button title="Edit" onClick={()=>handleEdit(idx)} >📝</button>
-                        <button title="Delete" onClick={()=>handleDelete(idx)}>❌</button>
-                        <button title="MoveUp" onClick={()=>handleMoveUp(idx)}>👆</button>
-                        <button title="MoveDown" onClick={()=>handleMoveDown(idx)}>👇</button>
-                        
+                        <span>{item}</span>
+                        <div className="btn-group"> 
+                            <button className="edit-btn" title="Edit" onClick={()=>handleEdit(idx)} >📝</button>
+                            <button className="delete-btn" title="Delete" onClick={()=>handleDelete(idx)}>❌</button>
+                            <button className="up-btn" title="MoveUp" onClick={()=>handleMoveUp(idx)}>👆</button>
+                            <button className="down-btn" title="MoveDown" onClick={()=>handleMoveDown(idx)}>👇</button>
+                          </div>  
                         
                         </li> 
                 ))}
