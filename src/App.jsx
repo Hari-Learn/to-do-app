@@ -9,7 +9,7 @@ function App() {
 
   return (
     <>
-     <h1>To Do App + React</h1>      
+          
      <Todo></Todo>
     </>
   )

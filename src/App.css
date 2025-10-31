@@ -1,0 +1,90 @@
+.to-do-form{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+h1{
+    font-size: 3rem;
+}
+
+button{
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    color: white;
+    background-color: rgb(10, 129, 208);
+    border: 0px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+input[type="text"]{
+    font-size: 1.5rem;
+    padding:8px;
+    margin-left: 2px;
+    border:2px solid gray;
+    border-radius: 5px;;
+}
+
+.add-btn{
+    background-color:  rgb(4, 171, 74);
+    margin-left: 3px;
+}
+.edit-btn{
+    background-color:  rgb(245, 244, 244);
+    margin-left: 2px;
+}
+.delete-btn{
+    background-color:  rgb(245, 244, 244);
+    margin-left: 2px;
+}
+.up-btn{
+    background-color:  rgb(245, 244, 244);
+    margin-left: 2px;
+}
+.down-btn{
+    background-color:  rgb(245, 244, 244);
+    margin-left: 2px;
+}
+.to-do-list {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.to-do-list ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.to-do-list li {
+  display: flex;
+  justify-content: space-between; /* Text left, buttons right */
+  align-items: center;
+  font-size: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border: 2px solid gray;
+  border-radius: 5px;
+  width: 700px;
+  background-color: #f9f9f9;
+  flex-wrap: nowrap;
+}
+li > span {
+  flex-grow: 1;          /* Take up available space */
+  word-wrap: break-word; /* Break long words */
+  white-space: normal;   /* Allow wrapping */
+  margin-right: 15px;    /* space between text and buttons */
+}
+
+.btn-group {
+  display: flex;
+  gap: 8px; /* Space between buttons */
+}
+
+
